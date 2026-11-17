@@ -30,6 +30,7 @@ window.DEFAULT_CV = {
     emails: ["chaiyong@cp.eng.chula.ac.th", "cragkhit@gmail.com"],
     links: [
       { label: "Publications", url: "https://cragkhit.github.io/research.html" },
+      { label: "CURSOR Research Lab", url: "https://lab-cursor.github.io/" },
       { label: "SE Corner Podcast", url: "https://creators.spotify.com/pod/profile/se-corner" }
     ]
   },
