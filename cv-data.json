@@ -1280,6 +1280,24 @@
     },
     {
       "type": "workshop",
+      "year": 2026,
+      "authors": "N. Lapprakobkit, M. Kondo, T. Xiao, M. Choetkiertikul, C. Ragkhitwetsagul, P. Sangaroonsilp, T. Sunetnanta, Y. Kamei",
+      "title": "Quantifying the Resolved Tasks and Cost That Test Feedback Adds to LLM-Based Program Repair",
+      "venue": "QuASoQ 2026, Bali, Indonesia",
+      "venueAcronym": "QuASoQ",
+      "venueFullName": "International Workshop on Quantitative Approaches to Software Quality"
+    },
+    {
+      "type": "workshop",
+      "year": 2026,
+      "authors": "P. Chan-On, O. Nourry, M. Choetkiertikul, C. Ragkhitwetsagul, R. G. Kula, Y. Higo",
+      "title": "Generating npm Library Descriptions from Package Names with LLMs: An Empirical Study",
+      "venue": "QuASoQ 2026, Bali, Indonesia",
+      "venueAcronym": "QuASoQ",
+      "venueFullName": "International Workshop on Quantitative Approaches to Software Quality"
+    },
+    {
+      "type": "workshop",
       "year": 2024,
       "authors": "R. Deeprom, S. Yang, Y. Higo, M. Choetkiertikul, C. Ragkhitwetsagul",
       "title": "Challenges in Adopting LLaMA: An Empirical Study of Discussions on Stack Overflow",
