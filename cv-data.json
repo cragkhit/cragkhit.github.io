@@ -406,6 +406,10 @@
       "venue": "Journal of Systems and Software",
       "links": [
         {
+          "label": "Preprint",
+          "url": "https://arxiv.org/abs/2309.15017"
+        },
+        {
           "label": "DOI",
           "url": "https://www.sciencedirect.com/science/article/abs/pii/S0164121223002303"
         }
@@ -420,6 +424,10 @@
       "title": "A taxonomy for mining and classifying privacy requirements in issue reports",
       "venue": "Information and Software Technology",
       "links": [
+        {
+          "label": "Preprint",
+          "url": "https://arxiv.org/abs/2101.01298"
+        },
         {
           "label": "DOI (Open Access)",
           "url": "https://doi.org/10.1016/j.infsof.2023.107162"
@@ -493,6 +501,10 @@
           "url": "publications/chaiyong_toxic_code_tse_2019.pdf"
         },
         {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/1806.07659"
+        },
+        {
           "label": "DOI",
           "url": "https://doi.org/10.1109/TSE.2019.2900307"
         },
@@ -563,6 +575,12 @@
       "authors": "N. Maneewan, O. Nourry, M. Choetkiertikul, C. Ragkhitwetsagul, R. G. Kula, Y. Higo",
       "title": "Generative Coding in the Wild: Exploring the Diversity of GenAI on GitHub",
       "venue": "APSEC 2026 — Posters Track",
+      "links": [
+        {
+          "label": "Preprint",
+          "url": "https://arxiv.org/abs/2612.09368"
+        }
+      ],
       "venueAcronym": "APSEC",
       "venueFullName": "Asia-Pacific Software Engineering Conference"
     },
@@ -588,6 +606,10 @@
       "title": "Quantifying Competitive Relationships Among Open-Source Software Projects",
       "venue": "MSR '26 — Research Track, Rio de Janeiro, Brazil (FOSS Award Runner-up)",
       "links": [
+        {
+          "label": "Preprint",
+          "url": "https://arxiv.org/abs/2602.17131"
+        },
         {
           "label": "DOI",
           "url": "https://doi.org/10.1145/3793302.3793339"
@@ -1139,6 +1161,10 @@
       "venue": "ICPC '22, Pittsburgh, PA, USA (Virtual), pp. 173–177",
       "links": [
         {
+          "label": "Preprint",
+          "url": "https://arxiv.org/abs/2203.15990"
+        },
+        {
           "label": "DOI",
           "url": "https://doi.org/10.1145/3524610.3527878"
         }
@@ -1270,6 +1296,10 @@
         {
           "label": "Preprint",
           "url": "publications/icsme2020_teddy.pdf"
+        },
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2009.03302"
         },
         {
           "label": "DOI",
