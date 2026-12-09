@@ -515,6 +515,10 @@
         {
           "label": "Preprint",
           "url": "https://arxiv.org/abs/2611.36967"
+        },
+        {
+          "label": "Slides",
+          "url": "publications/2026_APSEC_link_ranking_slides.pdf"
         }
       ],
       "venueAcronym": "APSEC",
