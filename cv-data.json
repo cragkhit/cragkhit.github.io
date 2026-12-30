@@ -287,6 +287,36 @@
     {
       "type": "journal",
       "year": 2026,
+      "authors": "J. Krinke, C. Ragkhitwetsagul",
+      "title": "How the misuse of a dataset harmed semantic clone detection",
+      "venue": "Empirical Software Engineering",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1007/s10664-026-11008-w"
+        }
+      ],
+      "venueAcronym": "EMSE",
+      "venueFullName": "Empirical Software Engineering"
+    },
+    {
+      "type": "journal",
+      "year": 2026,
+      "authors": "M. Choetkiertikul, T. Settewong, V. Jiravatvanich, U. Kaewpichai, K. Jipimai, S. Kancharoendee, C. Ragkhitwetsagul, R.G. Kula, A. Hoonlor, S. Pongpaichet, T. Sunetnanta",
+      "title": "An empirical comparison of Jupyter Notebooks in Kaggle and GitHub Data Science Projects",
+      "venue": "Empirical Software Engineering",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1007/s10664-026-10999-w"
+        }
+      ],
+      "venueAcronym": "EMSE",
+      "venueFullName": "Empirical Software Engineering"
+    },
+    {
+      "type": "journal",
+      "year": 2026,
       "authors": "I. Uchoa, D. Sousa, P. Maia, A. Uchôa, C. Ragkhitwetsagul, S. Freire, M. Paixao",
       "title": "A Mixed-Methods Study on the Lifecycle of Code Clones in Code Review",
       "venue": "Journal of Software Engineering Research and Development, 6:1",
